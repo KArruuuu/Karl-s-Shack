@@ -1,0 +1,88 @@
+body {
+  font-family: monospace, Arial, sans-serif;
+  background-image: url('https://www.reddit.com/r/Terraria/comments/ii56a2/drew_the_underground_jungle_in_my_own_pixel_art/');
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px; /* Add padding */
+}
+
+header::after {
+  content: ''; /* Clear float */
+  display: table;
+  clear: both;
+}
+
+header h1 {
+  margin: 0;
+  float: left; /* Float the h1 element to the left */
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex; /* Use flexbox for layout */
+  align-items: center; /* Align items vertically in the center */
+}
+
+.logo {
+  margin-right: 10px; /* Adjust margin for spacing between logo and shop name */
+}
+
+.logo img {
+  max-width: 50px; /* Set maximum width for the logo */
+  height: auto; /* Maintain aspect ratio */
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  float: right; /* Float the nav element to the right */
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.5); /* Background color with 50% opacity */
+}
+
+input[type="text"],
+input[type="password"],
+input[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  box-sizing: border-box;
+}
+
+input[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

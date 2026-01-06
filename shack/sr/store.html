@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karl's Shak</title>
+  <link rel="stylesheet" href="store.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="klo.png" alt="Logo">
+    </div>
+    <h1>Karl's Shack</h1>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#" onclick="checkLogin()">Equipment</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <div class="container">
+    <div class="tabs">
+      <button class="active" data-category="raw-materials">Raw Materials</button>
+      <button data-category="processed-materials">Processed Materials</button>
+      <button data-category="tools">Tools</button>
+      <button data-category="weapons">Weapons</button>
+      <button data-category="armor">Armor</button>
+    </div>
+    
+    <div id="items" class="items">
+      <!-- Items will be dynamically added here -->
+    </div>
+  </div>
+
+  <script src="store.js"></script>
+</body>
+</html>

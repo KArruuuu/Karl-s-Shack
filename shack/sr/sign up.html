@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Page</title>
+<link rel="stylesheet" type="text/css" href="sign up.css">
+<script src="sign up.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="klo.png" alt="Logo">
+  </div>
+  <h1>Karl's Shack</h1>
+  <nav>
+    <ul>
+      <li><a href="home.html?username=&password=#">Home</a></li>
+      <li><a href="#" onclick="checkLogin()">Equipment</a></li>
+      <li><a href="aboutus.html">About Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Registration</h2>
+  <form action="insert_data.php" method="post" onsubmit="return validateForm()">
+    <div>
+      <label for="name">Name</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    </div>
+    <div>
+      <label for="lastName">Last Name</label><br>
+      <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required>
+    </div>
+    <div>
+      <label for="username">Username</label><br>
+      <input type="text" id="username" name="username" placeholder="Enter your username" required>
+    </div>
+    <div>
+      <label for="password">Password</label><br>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required>
+    </div>
+    <div>
+      <label for="gender">Gender</label><br>
+      <select id="gender" name="gender" required>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+    <div>
+      <label for="country">Country</label><br>
+      <input type="text" id="country" name="country" placeholder="Enter your country" required>
+    </div>
+    <div>
+      <label for="religion">Religion</label><br>
+      <input type="text" id="religion" name="religion" placeholder="Enter your religion" required>
+    </div>
+    <div>
+      <label>Are you an adventurer?</label><br>
+      <input type="radio" id="adventurerYes" name="adventurer" value="yes" required>
+      <label for="adventurerYes">Yes</label>
+      <input type="radio" id="adventurerNo" name="adventurer" value="no" required>
+      <label for="adventurerNo">No</label>
+    </div>
+    <div>
+      <input type="checkbox" id="agree" name="agree" required>
+      <label for="agree">I have read and agree with the <a href="#" onclick="openModal()">terms and conditions</a>.</label>
+    </div>
+    <div>
+      <input type="submit" value="Register">
+    </div>
+  </form>
+</div>
+
+
+<div id="modal" class="modal" onclick="closeModal()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img src="Di ni scam PRAMIS AHAHHAHAHAHAHHA.png" alt="Terms and Conditions">
+  </div>
+</div>
+
+</body>
+</html>
+
+
+
